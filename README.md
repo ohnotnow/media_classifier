@@ -1,4 +1,4 @@
-# media_classifier
+# Media Classifier
 
 Small CLI helper that reads a list of file paths on stdin and emits JSONL
 classification suggestions to stdout using OpenAI. It is built for quick
@@ -23,9 +23,11 @@ sorting of messy media collections into a small set of categories.
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-Install dependencies:
+Clone the report and Install dependencies:
 
 ```
+git clone https://github.com/ohnotnow/media_classifier.git
+cd media_classifier
 uv sync
 ```
 
